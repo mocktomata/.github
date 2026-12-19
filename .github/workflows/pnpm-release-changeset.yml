@@ -65,7 +65,7 @@ jobs:
       # fails with "The following inputs have been renamed".
       - name: Create Release Pull Request or Publish to npm
         id: changesets
-        uses: changesets/action@v2.1.2
+        uses: changesets/action@v2.2.0
         with:
           commit-message: 'chore: version packages'
           version-script: pnpm run version
